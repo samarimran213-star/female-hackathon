@@ -1,415 +1,82 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
 
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Bootstrap Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
+    <title>Sign Up | Sahulat</title>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <body>
-      <div class="container">
-        <!-- NAVBAR -->
-        <header>
-          <nav class="navbar navbar-expand-lg fixed-top">
-            <div class="container">
-              <a class="navbar-brand d-flex align-items-center gap-2" href="#">
-                <img
-                  src="images/logo.png"
-                  class="logo-img"
-                  alt="Sahulat logo"
-                />
-                <span class="logo-head">Sahulat</span>
-              </a>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-              <button
-                class="navbar-toggler shadow-none border-none"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar"
-                aria-expanded="false"
-                aria-label="Toggle navigation"
-              >
-                <span class="navbar-toggler-icon"></span>
-              </button>
+<body>
 
-              <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav mx-auto">
-                  <li class="nav-item">
-                    <a class="nav-link active" href="/index.html">Home</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="/services.html">Services</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#bookings">My Bookings</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                  </li>
-                </ul>
+    <section class="signup-section">
 
-                <a href="/login.html" class="nav-btn">login</a>
-              </div>
+        <div class="signup-container">
+
+            <div class="signup-logo">
+                <a href="index.html">
+                    <img src="images/Sahulat Green Home Services Logo.png" alt="Sahulat Logo">
+                </a>
             </div>
-          </nav>
-        </header>
-        <!-- Form Section -->
-        <!-- SIGNUP SECTION -->
-        <main>
-          <section class="signup-section">
-            <div class="container">
-              <div class="row justify-content-center align-items-center">
-                <!-- LEFT CONTENT -->
-                <div class="col-lg-5 d-none d-lg-block">
-                  <div class="signup-info">
-                    <span class="info-badge">
-                      <i class="bi bi-shield-check"></i>
-                      Trusted Home Services
-                    </span>
 
-                    <h1>
-                      Everything You Need,
-                      <span>Just One Click Away.</span>
-                    </h1>
+            <h1>Create Account</h1>
+            <p>Join Sahulat and make your home services easier</p>
 
-                    <p>
-                      Create your Sahulat account and connect with trusted
-                      professionals for your everyday needs.
-                    </p>
+            <form>
 
-                    <div class="benefit-item">
-                      <i class="bi bi-patch-check-fill"></i>
-                      <span>Verified Service Professionals</span>
-                    </div>
-
-                    <div class="benefit-item">
-                      <i class="bi bi-calendar-check-fill"></i>
-                      <span>Easy and Quick Booking</span>
-                    </div>
-
-                    <div class="benefit-item">
-                      <i class="bi bi-shield-lock-fill"></i>
-                      <span>Safe and Convenient Experience</span>
-                    </div>
-
-                    <div class="signup-illustration">
-                      <i class="bi bi-house-heart-fill"></i>
-                      <span>Your Home, Our Responsibility</span>
-                    </div>
-                  </div>
+                <div class="signup-input">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
                 </div>
 
-                <!-- RIGHT SIGNUP FORM -->
-                <div class="col-lg-7 col-md-10 col-12">
-                  <div class="signup-card">
-                    <div class="form-heading">
-                      <div class="form-icon">
-                        <i class="bi bi-person-plus-fill"></i>
-                      </div>
-
-                      <h2>Create Your Account</h2>
-
-                      <p>Join Sahulat and get started today!</p>
-                    </div>
-
-                    <form action="#" method="post">
-                      <!-- FULL NAME -->
-                      <div class="mb-3">
-                        <label for="fullname" class="form-label">
-                          Full Name <span>*</span>
-                        </label>
-
-                        <div class="input-group">
-                          <span class="input-group-text">
-                            <i class="bi bi-person"></i>
-                          </span>
-
-                          <input
-                            type="text"
-                            class="form-control"
-                            id="fullname"
-                            name="fullname"
-                            placeholder="Enter your full name"
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <!-- EMAIL -->
-                      <div class="mb-3">
-                        <label for="email" class="form-label">
-                          Email Address <span>*</span>
-                        </label>
-
-                        <div class="input-group">
-                          <span class="input-group-text">
-                            <i class="bi bi-envelope"></i>
-                          </span>
-
-                          <input
-                            type="email"
-                            class="form-control"
-                            id="email"
-                            name="email"
-                            placeholder="example@email.com"
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <!-- PHONE AND AREA -->
-                      <div class="row">
-                        <div class="col-md-6 mb-3">
-                          <label for="phone" class="form-label">
-                            Phone Number <span>*</span>
-                          </label>
-
-                          <div class="input-group">
-                            <span class="input-group-text">
-                              <i class="bi bi-telephone"></i>
-                            </span>
-
-                            <input
-                              type="tel"
-                              class="form-control"
-                              id="phone"
-                              name="phone"
-                              placeholder="03XX-XXXXXXX"
-                              required
-                            />
-                          </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                          <label for="area" class="form-label">
-                            Your Area <span>*</span>
-                          </label>
-
-                          <div class="input-group">
-                            <span class="input-group-text">
-                              <i class="bi bi-geo-alt"></i>
-                            </span>
-
-                            <select
-                              class="form-select"
-                              id="area"
-                              name="area"
-                              required
-                            >
-                              <option value="" selected disabled>
-                                Select Area
-                              </option>
-                              <option>Gulshan</option>
-                              <option>DHA</option>
-                              <option>Johar</option>
-                              <option>Bahria Town</option>
-                              <option>Clifton</option>
-                              <option>Other</option>
-                            </select>
-                          </div>
-                        </div>
-                      </div>
-
-                      <!-- PASSWORD -->
-                      <div class="mb-3">
-                        <label for="password" class="form-label">
-                          Password <span>*</span>
-                        </label>
-
-                        <div class="input-group">
-                          <span class="input-group-text">
-                            <i class="bi bi-lock"></i>
-                          </span>
-
-                          <input
-                            type="password"
-                            class="form-control"
-                            id="password"
-                            name="password"
-                            placeholder="Create a password"
-                            minlength="8"
-                            required
-                          />
-                        </div>
-
-                        <small class="password-hint">
-                          Password must contain at least 8 characters.
-                        </small>
-                      </div>
-
-                      <!-- CONFIRM PASSWORD -->
-                      <div class="mb-3">
-                        <label for="confirm-password" class="form-label">
-                          Confirm Password <span>*</span>
-                        </label>
-
-                        <div class="input-group">
-                          <span class="input-group-text">
-                            <i class="bi bi-shield-lock"></i>
-                          </span>
-
-                          <input
-                            type="password"
-                            class="form-control"
-                            id="confirm-password"
-                            name="confirm-password"
-                            placeholder="Confirm your password"
-                            minlength="8"
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <!-- TERMS -->
-                      <div class="terms-check mb-4">
-                        <input type="checkbox" id="terms" required />
-
-                        <label for="terms">
-                          I agree to the
-                          <a href="#">Terms & Conditions</a>
-                          and
-                          <a href="#">Privacy Policy</a>.
-                        </label>
-                      </div>
-
-                      <!-- SIGNUP BUTTON -->
-                      <button type="submit" class="signup-btn">
-                        Create Account
-                        <i class="bi bi-arrow-right"></i>
-                      </button>
-                    </form>
-
-                    <!-- LOGIN LINK -->
-                    <div class="login-link">
-                      Already have an account?
-                      <a href="login.html">Login Now</a>
-                    </div>
-
-                    <div class="secure-note">
-                      <i class="bi bi-shield-check"></i>
-                      Your information is kept secure.
-                    </div>
-                  </div>
+                <div class="signup-input">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
                 </div>
-              </div>
+
+                <div class="signup-input">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="signup-input">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" required>
+                </div>
+
+                <div class="signup-input">
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="Confirm your password" required>
+                </div>
+
+                <div class="signup-terms">
+                    <label>
+                        <input type="checkbox" required>
+                        I agree to the Terms and Conditions
+                    </label>
+                </div>
+
+                <button type="submit" class="signup-submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <div class="signup-bottom">
+                <p>Already have an account?
+                    <a href="login.html">Login</a>
+                </p>
+
+                <a href="index.html" class="signup-home">Back to Home</a>
             </div>
-          </section>
-        </main>
-        
-      </div>
- <!-- FOOTER SECTION -->
-    <footer class="footer" id="contact">
-      <div class="container">
-        <div class="row footer-main">
-          <!-- Logo and Description -->
-          <div class="col-12 col-md-5 col-lg-4">
-            <div class="footer-brand">
-              <a href="#" class="footer-logo">
-                <img src="images/logo.png" alt="Sahulat Logo" />
-                <span>Sahulat</span>
-              </a>
 
-              <p>
-                One app for everyday services. Making your daily life easier
-                with trusted professionals.
-              </p>
-            </div>
-          </div>
-
-          <!-- Quick Links -->
-          <div class="col-6 col-md-3 col-lg-2">
-            <div class="footer-links">
-              <h5>Quick Links</h5>
-              <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#bookings">My Bookings</a></li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Contact Information -->
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="footer-contact">
-              <h5>Contact Us</h5>
-
-              <p>
-                <i class="bi bi-envelope-fill"></i>
-                hello@sahulat.pk
-              </p>
-
-              <p>
-                <i class="bi bi-telephone-fill"></i>
-                +92 300 1234567
-              </p>
-
-              <p>
-                <i class="bi bi-geo-alt-fill"></i>
-                Karachi, Pakistan
-              </p>
-            </div>
-          </div>
-
-          <!-- Social Media -->
-          <div class="col-12 col-lg-3">
-            <div class="footer-social">
-              <h5>Follow Us</h5>
-
-              <div class="social-icons">
-                <a href="#">
-                  <i class="bi bi-facebook"></i>
-                </a>
-
-                <a href="#">
-                  <i class="bi bi-instagram"></i>
-                </a>
-
-                <a href="#">
-                  <i class="bi bi-twitter-x"></i>
-                </a>
-
-                <a href="#">
-                  <i class="bi bi-linkedin"></i>
-                </a>
-              </div>
-            </div>
-          </div>
         </div>
 
-        <!-- Copyright -->
-        <div class="footer-bottom">
-          <p>© 2026 Sahulat. All rights reserved.</p>
-        </div>
-      </div>
-    </footer>
+    </section>
 
-    </body>
-  </body>
+</body>
 </html>
